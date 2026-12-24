@@ -1,8 +1,10 @@
 # 白紫龙娘 · GPT 娘 Q 版手办
 
+**[CC BY-NC-SA 4.0](LICENSE) · 署名、非商业性使用、相同方式共享**　[中文摘要](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) · [授权范围与署名示例](RIGHTS.md)
+
 我想把这只白眼、挂着两滴口水的小白龙摆在桌上，也想让同样喜欢她的人能自己打印一只。**所有文件免费下载，分享没有任何盈利目的。**
 
-> 角色原设致谢 B 站 UP 主 [ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597)。我不是角色创作者，不拥有角色或原画的任何版权，也不对本项目分享的模型和文件主张版权。
+> 角色原设致谢 B 站 UP 主 [ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597)。我不是角色创作者，不拥有角色或原画的任何版权。上述许可仅覆盖本项目有权授权的部分。
 >
 > 本款 [Q 版三视图](https://xn--pssy23gqgbz2d718b.com/works/gpt202610310001.html)的原作者与授权尚未确认。请尊重原作者的权利，仅作个人非商业交流，保留署名与来源。详见[角色署名与版权说明](RIGHTS.md)。
 
@@ -14,10 +16,10 @@
 
 | 下载 | 适合谁 | 包含内容 |
 | --- | --- | --- |
-| [Bambu Lab P1S](https://github.com/qiang0818a/gpt-chan-white-dragon/releases/download/v1.0.0/WhiteDragon-200mm-P1S.zip) | 使用 P1S | 试配件、五盘正式工程、两盘省时替换版 |
-| [Bambu Lab X1 Carbon](https://github.com/qiang0818a/gpt-chan-white-dragon/releases/download/v1.0.0/WhiteDragon-200mm-X1C.zip) | 使用 X1 Carbon | 对应机型的同一套 3MF 工程 |
-| [通用 STL](https://github.com/qiang0818a/gpt-chan-white-dragon/releases/download/v1.0.0/WhiteDragon-200mm-STL.zip) | 其他机型或自行切片 | 毫米制分件、试配环和销钉 |
-| [完整模型包](https://github.com/qiang0818a/gpt-chan-white-dragon/releases/download/v1.0.0/WhiteDragon-200mm-Full.zip) | 编辑造型、查看装配或手工上色 | Blender 双场景、两套 3MF、STL、离线 3D 预览、高清渲染与检查记录 |
+| [Bambu Lab P1S](https://github.com/qiang0818a/gpt-chan-white-dragon/releases/latest/download/WhiteDragon-200mm-P1S.zip) | 使用 P1S | 试配件、五盘正式工程、两盘省时替换版 |
+| [Bambu Lab X1 Carbon](https://github.com/qiang0818a/gpt-chan-white-dragon/releases/latest/download/WhiteDragon-200mm-X1C.zip) | 使用 X1 Carbon | 对应机型的同一套 3MF 工程 |
+| [通用 STL](https://github.com/qiang0818a/gpt-chan-white-dragon/releases/latest/download/WhiteDragon-200mm-STL.zip) | 其他机型或自行切片 | 毫米制分件、试配环和销钉 |
+| [完整模型包](https://github.com/qiang0818a/gpt-chan-white-dragon/releases/latest/download/WhiteDragon-200mm-Full.zip) | 编辑造型、查看装配或手工上色 | Blender 双场景、两套 3MF、STL、离线 3D 预览、高清渲染与检查记录 |
 
 ## 打印前先试配
 
